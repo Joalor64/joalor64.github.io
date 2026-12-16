@@ -5,11 +5,11 @@
             subtitle: "My cool Incredibox mod that's better to be enjoyed than to be explained.",
             imagePath: "/img/foreverbox/",
             dataPath: "/data/foreverbox/",
-            versionNames: ["Battle", "Ascension", "New Era", "Golden Sands", "Quartzland", "Sunlight Shore"],
+            versionNames: ["Battle", "Ascension", "New Era", "Golden Sands", "Quartzland"],
             availableVersions: ["1", "2", "3", "4", "5"],
-            unavailableVersions: ["6"],
+            unavailableVersions: [],
             colors: { "1": "#8c14f7", "2": "#00e9ff", "3": "#b6b6d4", "4": "#dcb551", "5": "#00d7ff" },
-            banner: { text: "Foreverbox is no longer being worked on. Thanks for playing!", className: "discontinued" }
+            banner: { text: "Foreverbox will recieve one last update! Don't expect it to soon though!", className: "notice" }
         },
         dreambox: {
             title: "Dreambox",

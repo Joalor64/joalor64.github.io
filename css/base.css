@@ -265,6 +265,10 @@ footer p {
     background: linear-gradient(90deg, #ffb3b3 0%, #ff8282 100%);
 }
 
+.announcement-banner.notice {
+    background: linear-gradient(90deg, #fff2b3 0%, #ffda82 100%);
+}
+
 .announcement-banner.completed {
     background: linear-gradient(90deg, #b3ffb3 0%, #8cff8c 100%);
 }
