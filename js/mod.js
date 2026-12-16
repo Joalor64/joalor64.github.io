@@ -9,7 +9,7 @@
             availableVersions: ["1", "2", "3", "4", "5"],
             unavailableVersions: [],
             colors: { "1": "#8c14f7", "2": "#00e9ff", "3": "#b6b6d4", "4": "#dcb551", "5": "#00d7ff" },
-            banner: { text: "Foreverbox will recieve one last update! Don't expect it to soon though!", className: "notice" }
+            banner: { text: "Foreverbox will recieve one last update! Don't expect it to soon though!" }
         },
         dreambox: {
             title: "Dreambox",
